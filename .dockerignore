@@ -1,0 +1,29 @@
+# Git
+.git
+.gitignore
+
+# Data
+data/
+*.db
+
+# Environment
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+
+# Docs
+docs/
+*.md
+!README.md
+
+# Build artifacts
+bin/
+dist/
+tmp/
+
+# Test
+*_test.go
+coverage.*
