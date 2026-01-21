@@ -20,7 +20,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/zrs-products/license-key-manager.git
+git clone https://github.com/iannil/license-key-manager.git
 cd license-key-manager
 
 # 配置环境变量

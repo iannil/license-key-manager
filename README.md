@@ -20,7 +20,7 @@ A "set-and-forget" software license management microservice for indie developers
 
 ```bash
 # Clone the repository
-git clone https://github.com/zrs-products/license-key-manager.git
+git clone https://github.com/iannil/license-key-manager.git
 cd license-key-manager
 
 # Configure environment variables
