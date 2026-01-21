@@ -297,6 +297,19 @@ go build -o bin/license-manager ./cmd/server
 
 ## 路线图
 
+### V1.0（已完成）
+
+- [x] 授权码生成与管理
+- [x] 授权激活 / 验证 / 解绑 API
+- [x] 管理 API（创建 / 查询 / 吊销授权码）
+- [x] Gumroad Webhook 集成
+- [x] LemonSqueezy Webhook 集成
+- [x] SQLite 数据库支持
+- [x] Docker 部署支持
+- [x] 单元测试
+
+### 未来计划
+
 - [ ] Go-Cache 缓存层（高频验证请求优化）
 - [ ] 离线验证（RSA 签名许可文件）
 - [ ] 浮动授权（基于心跳）

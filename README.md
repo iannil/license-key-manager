@@ -297,6 +297,19 @@ go build -o bin/license-manager ./cmd/server
 
 ## Roadmap
 
+### V1.0 (Completed)
+
+- [x] License key generation and management
+- [x] License activation / validation / deactivation APIs
+- [x] Admin APIs (create / query / revoke licenses)
+- [x] Gumroad webhook integration
+- [x] LemonSqueezy webhook integration
+- [x] SQLite database support
+- [x] Docker deployment support
+- [x] Unit tests
+
+### Future Plans
+
 - [ ] Go-Cache for high-frequency validation caching
 - [ ] Offline validation (RSA-signed license files)
 - [ ] Floating licenses (heartbeat-based)
